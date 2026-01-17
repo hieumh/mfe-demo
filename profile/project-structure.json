@@ -1,0 +1,247 @@
+{
+  "name": "shell",
+  "type": "directory",
+  "path": "d:\\Code\\Reactjs\\mfe-demo\\shell",
+  "children": [
+    {
+      "name": "eslint.config.js",
+      "type": "file"
+    },
+    {
+      "name": "index.html",
+      "type": "file"
+    },
+    {
+      "name": "package.json",
+      "type": "file"
+    },
+    {
+      "name": "README.md",
+      "type": "file"
+    },
+    {
+      "name": "tsconfig.app.json",
+      "type": "file"
+    },
+    {
+      "name": "tsconfig.json",
+      "type": "file"
+    },
+    {
+      "name": "tsconfig.node.json",
+      "type": "file"
+    },
+    {
+      "name": "vite.config.ts",
+      "type": "file"
+    },
+    {
+      "name": "public",
+      "type": "directory",
+      "children": []
+    },
+    {
+      "name": "src",
+      "type": "directory",
+      "children": [
+        {
+          "name": "App.tsx",
+          "type": "file"
+        },
+        {
+          "name": "main.tsx",
+          "type": "file"
+        },
+        {
+          "name": "app",
+          "type": "directory",
+          "children": [
+            {
+              "name": "rootReducer.ts",
+              "type": "file"
+            },
+            {
+              "name": "rootSaga.ts",
+              "type": "file"
+            },
+            {
+              "name": "routers.tsx",
+              "type": "file"
+            },
+            {
+              "name": "store.ts",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "name": "assets",
+          "type": "directory",
+          "children": []
+        },
+        {
+          "name": "modules",
+          "type": "directory",
+          "children": [
+            {
+              "name": "auth",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "auth.actions.ts",
+                  "type": "file"
+                },
+                {
+                  "name": "auth.model.ts",
+                  "type": "file"
+                },
+                {
+                  "name": "auth.service.ts",
+                  "type": "file"
+                },
+                {
+                  "name": "auth.slice.ts",
+                  "type": "file"
+                },
+                {
+                  "name": "authSaga.ts",
+                  "type": "file"
+                },
+                {
+                  "name": "route.tsx",
+                  "type": "file"
+                },
+                {
+                  "name": "pages",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "name": "Login.page.tsx",
+                      "type": "file"
+                    },
+                    {
+                      "name": "Register.page.tsx",
+                      "type": "file"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "dashboard",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "route.tsx",
+                  "type": "file"
+                },
+                {
+                  "name": "pages",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "name": "Dashboard.component.tsx",
+                      "type": "file"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "home",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "route.tsx",
+                  "type": "file"
+                },
+                {
+                  "name": "pages",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "name": "Home.page.tsx",
+                      "type": "file"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "profile",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "route.tsx",
+                  "type": "file"
+                },
+                {
+                  "name": "pages",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "name": "Profile.component.tsx",
+                      "type": "file"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "shared",
+          "type": "directory",
+          "children": [
+            {
+              "name": "constants",
+              "type": "directory",
+              "children": []
+            },
+            {
+              "name": "hooks",
+              "type": "directory",
+              "children": []
+            },
+            {
+              "name": "layout",
+              "type": "directory",
+              "children": []
+            },
+            {
+              "name": "ui",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "Button",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "name": "Button.component.tsx",
+                      "type": "file"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "utils",
+              "type": "directory",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "types",
+          "type": "directory",
+          "children": [
+            {
+              "name": "remotes.d.ts",
+              "type": "file"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
